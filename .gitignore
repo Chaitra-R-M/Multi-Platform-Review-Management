@@ -1,0 +1,18 @@
+# Environment files containing credentials
+.env
+*.env
+
+# Local Database Files (if using SQLite)
+*.db
+*.sqlite3
+
+# Python Bytecode & Virtual Environments
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# IDE & OS files
+.vscode/
+.idea/
+.DS_Store

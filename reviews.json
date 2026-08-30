@@ -1,0 +1,30 @@
+[
+    {
+        "source":"google",
+        "external_id":"rev_ge_100",
+        "author_name":"Jayprakash",
+        "rating":1,
+        "review_text":"We waited over 45 minutes for our food, and when it arrived, it was completely cold. Extremely disappointing service."
+    },
+    {
+        "source":"yelp",
+        "external_id":"rev_ye_101",
+        "author_name":"Sumit Rao",
+        "rating":5,
+        "review_text":"The ambient lighting and pasta were incredible! Outstanding service from our waiter Alex."
+    },
+    {
+        "source":"tripadvisor",
+        "external_id":"rev_t_103",
+        "author_name":"Meena ",
+        "rating":3,
+        "review_text":"Portion sizes were okay, but prices have increased by 30% since last year."
+    },
+    {
+    "source": "yelp",
+    "external_id": "rev_urg_003",
+    "author_name": "Elena R.",
+    "rating": 1,
+    "review_text": "The delivery driver was aggressive, yelled at my family at our front door, and refused to leave until I threatened to call the police. Horrible security concern!"
+    }    
+]
